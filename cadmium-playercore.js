@@ -96409,7 +96409,7 @@ $configResolved$=` + n)
                             makeLowerCase: !0
                         })
                     }),
-                    a = e6({}, DV(), {
+                    a = e6(window.globalOptions?.enableDolbyVision === true ? { enabledv: true } : {}, DV(), {
                         makeLowerCase: !0
                     });
                     var r = IMe().cadmiumconfig;
