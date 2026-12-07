@@ -14,6 +14,7 @@ https://microsoftedge.microsoft.com/addons/detail/oikpkeeoofpiapmjioabikmgjeaogg
 6, Adjust the subtitle font for the new version   
 　　Use the old style for some subtitles:   
 　　　ro zh-Hans zh-Hant ko vi ar he hi th en es   
+7, **Enable Dolby Vision** (unchecked by default): leave unchecked to let Netflix decide, or check to request Dolby Vision on a compatible display. If your display has separate HDR10 and Dolby Vision modes, select Dolby Vision; the extension does not switch display modes. Click **Save** and reload the Netflix tab to apply. An explicit `enableDV=true` or `enableDV=false` in the playback URL takes priority. Normal codec and DRM capability checks still apply.
     
     
     

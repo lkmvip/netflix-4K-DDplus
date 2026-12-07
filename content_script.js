@@ -45,6 +45,7 @@ chromeStorageGet({
     fkhouse: false,
     useallSub: false,
     useddplus: false,
+    enableDolbyVision: false,
     useAVC: false,
     useFHD: false,
     useHA: false,
